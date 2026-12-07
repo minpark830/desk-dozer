@@ -1,0 +1,40 @@
+# MPLAB X / XC8 build output
+
+#Build Directories
+[Dd]ebug/
+[Rr]elease/
+firmware/build/
+firmware/dist/
+firmware/.generated_files/
+firmware/nbproject/private/
+firmware/nbproject/Makefile-local-*.mk
+firmware/nbproject/Makefile-genesis.properties
+__pycache__/
+
+#Build Results
+*.o
+*.d
+*.eep
+*.elf
+*.hex
+*.map
+*.srec
+
+# Editor and OS files (the recommended extensions list stays tracked)
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+
+# Node dependencies
+/node_modules/
+
+# Arduino and make build output
+WebServer/build/
+firmware/tests/build/
+firmware/tests/esp32_c3_uart/build/
+
+# Local Wi-Fi credentials for the ESP32 sketch (template: WebServer/secrets.example.h)
+WebServer/secrets.h
+
+# Separate local clone used as the publish target, not part of this repository
+/desk-dozer/

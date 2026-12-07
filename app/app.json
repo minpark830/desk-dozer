@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "DeskDozer",
+    "slug": "deskdozer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.deskdozer.tabletop",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Take a photo of your tabletop to arrange its objects.",
+        "NSPhotoLibraryUsageDescription": "Choose a tabletop photo to arrange.",
+        "NSPhotoLibraryAddUsageDescription": "Save your arranged tabletop image.",
+        "NSLocalNetworkUsageDescription": "Send planned robot routes to your ESP32 on the local network.",
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "package": "com.deskdozer.tabletop",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0D12",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ]
+  }
+}
